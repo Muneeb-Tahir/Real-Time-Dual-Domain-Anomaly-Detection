@@ -1,0 +1,133 @@
+absl-py==2.5.1
+altair==6.3.0
+annotated-types==0.8.0
+anyio==4.15.1
+asttokens @ file:///home/conda/feedstock_root/build_artifacts/asttokens_1783975656336/work
+astunparse==1.6.3
+attrs==26.1.0
+certifi==2026.7.22
+charset-normalizer==3.5.1
+click==8.5.0
+cloudpickle==3.1.2
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1733218098505/work
+comm @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_comm_1753453984/work
+contourpy==1.4.0
+cycler==0.12.1
+debugpy @ file:///D:/bld/bld/rattler-build_debugpy_1789745263/work
+defusedxml==0.7.1
+executing @ file:///home/conda/feedstock_root/build_artifacts/executing_1756729339227/work
+Farama-Notifications==0.0.6
+filelock==3.32.3
+flatbuffers==25.12.19
+fonttools==4.65.0
+formulaic==1.2.2
+fsspec==2026.7.0
+gast==0.7.0
+google-pasta==0.2.0
+grpcio==1.84.0
+gymnasium==1.3.0
+h11==0.16.0
+h5py==3.14.0
+hf-xet==1.7.0
+httpcore2==2.13.1
+httptools==0.8.0
+httpx2==2.13.1
+huggingface_hub==2.2.0
+idna==3.20
+iniconfig==2.3.1
+interface_meta==2.0.1
+ipykernel @ file:///D:/bld/bld/rattler-build_ipykernel_1790707935/work
+ipython @ file:///D:/bld/bld/rattler-build_ipython_1788260382/work
+ipython_pygments_lexers @ file:///home/conda/feedstock_root/build_artifacts/ipython_pygments_lexers_1737123620466/work
+itsdangerous==2.2.0
+jedi @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_jedi_1782251948/work
+Jinja2==3.1.6
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter_client @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_jupyter_client_1787929615/work
+jupyter_core @ file:///D:/bld/bld/rattler-build_jupyter_core_1760643889/work
+keras==3.15.1
+kiwisolver==1.5.1
+libclang==18.1.1
+markdown-it-py==4.2.0
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1778264321245/work
+mdurl==0.1.2
+ml_dtypes==0.6.0
+mpmath==1.3.0
+namex==0.1.0
+narwhals==2.26.0
+nest-asyncio2 @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_nest-asyncio2_1790240046/work
+networkx==3.6.1
+nltk==3.10.4
+numpy==2.5.3
+opt_einsum==3.4.0
+optree==0.20.0
+packaging==26.3
+pandas==3.0.6
+parso @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_parso_1777722955/work
+patsy==1.0.3
+pillow==12.3.0
+platformdirs @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_platformdirs_1791424402/work
+plotly==7.1.0
+pluggy==1.7.0
+prompt_toolkit @ file:///home/conda/feedstock_root/build_artifacts/prompt-toolkit_1785160527032/work
+protobuf==7.36.2
+psutil @ file:///D:/bld/bld/rattler-build_psutil_1789682050/work
+pure_eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_1789159354067/work
+pyarrow==25.0.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+pydeck==0.9.3
+Pygments @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pygments_1786995678/work
+pyparsing==3.3.3
+pytest==9.2.0
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+python-multipart==0.0.32
+PyWavelets==1.10.0
+pywin32 @ file:///D:/bld/bld/rattler-build_pywin32_1789685718/work
+PyYAML==6.0.3
+pyzmq @ file:///D:/bld/bld/rattler-build_pyzmq_1789730188/work
+referencing==0.37.0
+regex==2026.9.29
+requests==2.34.2
+rich==15.0.0
+river==0.26.1
+rpds-py==2026.6.3
+scikit-learn==1.9.1
+scipy==1.18.1
+sdft==1.4
+seaborn==0.13.2
+setuptools==78.1.0
+six @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work
+stable_baselines3==2.9.0
+stack_data @ file:///home/conda/feedstock_root/build_artifacts/stack_data_1733569443808/work
+starlette==1.7.0
+statsmodels==0.15.0
+streamlit==1.64.0
+sympy==1.14.0
+tensorflow==2.21.0
+termcolor==3.3.0
+threadpoolctl==3.7.0
+toml==0.10.2
+torch==2.15.0
+torchaudio==2.11.0+cu128
+torchvision==0.29.2
+tornado @ file:///D:/bld/tornado_1789911001518/work
+tqdm==4.70.1
+traitlets @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_traitlets_1785761789/work
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1783002732/work
+tzdata==2026.4
+urllib3==2.8.0
+uvicorn==0.53.0
+watchdog==6.0.0
+wcwidth @ file:///D:/bld/bld/rattler-build_wcwidth_1791194558/work
+websockets==16.1.1
+wheel==0.47.0
+wordcloud==1.9.6
+wrapt==2.5.0
+xgboost==3.4.1

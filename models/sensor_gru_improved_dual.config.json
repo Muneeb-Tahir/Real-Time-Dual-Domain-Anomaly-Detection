@@ -1,0 +1,42 @@
+{
+  "model_config": {
+    "input_size": 21,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "num_classes": 10,
+    "dropout": 0.3,
+    "bidirectional": true
+  },
+  "hann_windowed": true,
+  "sample_rate": 48000,
+  "test_metrics": {
+    "clean": {
+      "n": 572,
+      "de_acc": 0.9318,
+      "dual_acc": 0.9825,
+      "dual_macro_f1": 0.9829,
+      "dual_mcc": 0.9807
+    },
+    "15dB": {
+      "n": 572,
+      "de_acc": 0.9388,
+      "dual_acc": 0.993,
+      "dual_macro_f1": 0.9932,
+      "dual_mcc": 0.9923
+    },
+    "10dB": {
+      "n": 572,
+      "de_acc": 0.9301,
+      "dual_acc": 0.993,
+      "dual_macro_f1": 0.9932,
+      "dual_mcc": 0.9922
+    },
+    "5dB": {
+      "n": 572,
+      "de_acc": 0.9003,
+      "dual_acc": 1.0,
+      "dual_macro_f1": 1.0,
+      "dual_mcc": 1.0
+    }
+  }
+}

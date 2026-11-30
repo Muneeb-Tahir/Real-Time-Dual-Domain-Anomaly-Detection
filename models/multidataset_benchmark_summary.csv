@@ -1,0 +1,21 @@
+Dataset,Strategy,Accuracy,Macro_F1,Weighted_F1,Precision,Recall,ROC_AUC
+CWRU,1. CWRU-Only (Legacy 9),0.9957,0.9966,0.9957,0.9968,0.9965,0.9998
+CWRU,2. Naive Multi-Dataset Pool (Legacy 9),0.9957,0.9966,0.9957,0.9968,0.9965,1.0
+CWRU,3. Single-Dataset Specialist (C=1),1.0,1.0,1.0,1.0,1.0,1.0
+CWRU,4. Universal Benchmark Mode (dual_channel=False),1.0,1.0,1.0,1.0,1.0,1.0
+CWRU,5. VectoGuard Full Mode (dual_channel=True),1.0,1.0,1.0,1.0,1.0,1.0
+Paderborn,1. CWRU-Only (Legacy 9),0.3025,0.261,0.24,0.7247,0.4188,0.5838
+Paderborn,2. Naive Multi-Dataset Pool (Legacy 9),0.3575,0.2894,0.3473,0.2944,0.2979,0.5022
+Paderborn,3. Single-Dataset Specialist (C=1),0.5125,0.4065,0.4878,0.3896,0.4271,0.5676
+Paderborn,4. Universal Benchmark Mode (dual_channel=False),0.505,0.4044,0.4853,0.3904,0.4208,0.5292
+Paderborn,5. VectoGuard Full Mode (dual_channel=True),0.5,0.4,0.48,0.3864,0.4167,0.5325
+MFPT,1. CWRU-Only (Legacy 9),0.48,0.4349,0.3523,0.36,0.56,0.4654
+MFPT,2. Naive Multi-Dataset Pool (Legacy 9),0.8629,0.8905,0.8593,0.9192,0.8933,0.9763
+MFPT,3. Single-Dataset Specialist (C=1),0.8629,0.8905,0.8593,0.9192,0.8933,1.0
+MFPT,4. Universal Benchmark Mode (dual_channel=False),1.0,1.0,1.0,1.0,1.0,1.0
+MFPT,5. VectoGuard Full Mode (dual_channel=True),1.0,1.0,1.0,1.0,1.0,1.0
+XJTU-SY,1. CWRU-Only (Legacy 9),0.6857,0.5008,0.633,0.4777,0.5605,0.6649
+XJTU-SY,2. Naive Multi-Dataset Pool (Legacy 9),0.9143,0.9,0.915,0.9333,0.8873,1.0
+XJTU-SY,3. Single-Dataset Specialist (C=1),0.9786,0.9696,0.9789,0.963,0.9792,1.0
+XJTU-SY,4. Universal Benchmark Mode (dual_channel=False),0.9357,0.9129,0.9375,0.9091,0.9375,1.0
+XJTU-SY,5. VectoGuard Full Mode (dual_channel=True),0.9857,0.9796,0.9858,0.9744,0.9861,1.0

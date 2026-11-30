@@ -1,0 +1,10 @@
+Fault,n_windows,delay_windows,delay_sec,detected,detection_rate
+Ball_007,61,0,0.0,True,1.0
+Ball_014,61,0,0.0,True,1.0
+Ball_021,61,0,0.0,True,1.0
+IR_007,61,0,0.0,True,1.0
+IR_014,61,0,0.0,True,1.0
+IR_021,61,0,0.0,True,1.0
+OR_007,61,0,0.0,True,1.0
+OR_014,60,0,0.0,True,1.0
+OR_021,61,0,0.0,True,1.0

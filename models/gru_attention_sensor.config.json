@@ -1,0 +1,13 @@
+{
+  "model_config": {
+    "input_size": 21,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "num_classes": 10,
+    "dropout": 0.3,
+    "bidirectional": true,
+    "seq_len": 10
+  },
+  "accuracy": 1.0,
+  "f1": 1.0
+}

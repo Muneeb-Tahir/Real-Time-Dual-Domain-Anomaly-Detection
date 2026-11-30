@@ -1,0 +1,9 @@
+{
+  "gate_config": {
+    "state_dim": 12,
+    "dwt_levels": 3,
+    "hidden_size": 48,
+    "max_tau_mult": 2.5
+  },
+  "best_val_loss": null
+}

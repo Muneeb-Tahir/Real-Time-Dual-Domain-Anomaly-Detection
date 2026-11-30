@@ -1,0 +1,3135 @@
+{
+  "generated_at_utc": "2026-11-20T21:43:26.737734+00:00",
+  "universal_v3": {
+    "schema": [
+      "Inner_Race",
+      "Normal",
+      "Outer_Race"
+    ],
+    "schema_note": "Harmonized 3-class universal schema (Inner_Race, Normal, Outer_Race). Ball/Roller defects are out-of-schema for Tier-1 and handled by Tier-2 10-class Dual GRU.",
+    "n_features": 71,
+    "cwru_sampling_rate_hz": 48000.0,
+    "healthy_baseline_normal_only_verified": true,
+    "global_normal_log_rms_median": -0.2257,
+    "five_seed_summary": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "accuracy": {
+        "mean": 0.8669,
+        "std": 0.0054
+      },
+      "macro_f1": {
+        "mean": 0.8654,
+        "std": 0.0052
+      },
+      "mcc": {
+        "mean": 0.7999,
+        "std": 0.008
+      },
+      "fault_recall": {
+        "mean": 0.9587,
+        "std": 0.0017
+      },
+      "fpr": {
+        "mean": 0.1145,
+        "std": 0.0028
+      },
+      "ece_after_cal": {
+        "mean": 0.0246,
+        "std": 0.0029
+      },
+      "brier_after_cal": {
+        "mean": 0.1887,
+        "std": 0.0022
+      }
+    },
+    "seed42_bootstrap_ci95": {
+      "accuracy_ci95": [
+        0.8447,
+        0.873
+      ],
+      "macro_f1_ci95": [
+        0.8435,
+        0.8716
+      ],
+      "mcc_ci95": [
+        0.7668,
+        0.8093
+      ]
+    },
+    "seed42_argmax": {
+      "n": 2150,
+      "accuracy": 0.8637,
+      "macro_precision": 0.8658,
+      "macro_recall": 0.8628,
+      "macro_f1": 0.8634,
+      "weighted_f1": 0.8651,
+      "balanced_accuracy": 0.8628,
+      "mcc": 0.7952,
+      "macro_roc_auc": 0.9617,
+      "macro_pr_auc": 0.9288,
+      "ece": 0.0276,
+      "brier_score": 0.1919,
+      "fault_recall": 0.9764,
+      "fpr": 0.1199,
+      "fnr": 0.0236,
+      "confusion_matrix": [
+        [
+          544,
+          34,
+          72
+        ],
+        [
+          59,
+          587,
+          21
+        ],
+        [
+          106,
+          1,
+          726
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          83.7,
+          5.2,
+          11.1
+        ],
+        [
+          8.8,
+          88.0,
+          3.1
+        ],
+        [
+          12.7,
+          0.1,
+          87.2
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          76.7,
+          5.5,
+          8.8
+        ],
+        [
+          8.3,
+          94.4,
+          2.6
+        ],
+        [
+          15.0,
+          0.2,
+          88.6
+        ]
+      ],
+      "per_dataset": {
+        "CWRU": {
+          "n": 230,
+          "accuracy": 0.9957,
+          "macro_f1": 0.9966,
+          "mcc": 0.993
+        },
+        "IMS": {
+          "n": 240,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0
+        },
+        "MFPT": {
+          "n": 996,
+          "accuracy": 0.9106,
+          "macro_f1": 0.9161,
+          "mcc": 0.8763
+        },
+        "Paderborn": {
+          "n": 400,
+          "accuracy": 0.6125,
+          "macro_f1": 0.4584,
+          "mcc": 0.3767
+        },
+        "XJTU-SY": {
+          "n": 284,
+          "accuracy": 0.831,
+          "macro_f1": 0.7959,
+          "mcc": 0.7519
+        }
+      },
+      "worst_recording": {
+        "group": "Bearing1_4_Inner_Race_test",
+        "accuracy": 0.0
+      }
+    },
+    "seed42_cost_sensitive": {
+      "n": 2150,
+      "accuracy": 0.8595,
+      "macro_precision": 0.8585,
+      "macro_recall": 0.8593,
+      "macro_f1": 0.8583,
+      "weighted_f1": 0.8605,
+      "balanced_accuracy": 0.8593,
+      "mcc": 0.789,
+      "macro_roc_auc": 0.9617,
+      "macro_pr_auc": 0.9288,
+      "ece": 0.0276,
+      "brier_score": 0.1919,
+      "fault_recall": 0.9562,
+      "fpr": 0.1124,
+      "fnr": 0.0438,
+      "confusion_matrix": [
+        [
+          540,
+          50,
+          60
+        ],
+        [
+          59,
+          592,
+          16
+        ],
+        [
+          102,
+          15,
+          716
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          83.1,
+          7.7,
+          9.2
+        ],
+        [
+          8.8,
+          88.8,
+          2.4
+        ],
+        [
+          12.2,
+          1.8,
+          86.0
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          77.0,
+          7.6,
+          7.6
+        ],
+        [
+          8.4,
+          90.1,
+          2.0
+        ],
+        [
+          14.6,
+          2.3,
+          90.4
+        ]
+      ],
+      "per_dataset": {
+        "CWRU": {
+          "n": 230,
+          "accuracy": 0.9957,
+          "macro_f1": 0.9966,
+          "mcc": 0.993
+        },
+        "IMS": {
+          "n": 240,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0
+        },
+        "MFPT": {
+          "n": 996,
+          "accuracy": 0.9106,
+          "macro_f1": 0.9161,
+          "mcc": 0.8763
+        },
+        "Paderborn": {
+          "n": 400,
+          "accuracy": 0.59,
+          "macro_f1": 0.4824,
+          "mcc": 0.3453
+        },
+        "XJTU-SY": {
+          "n": 284,
+          "accuracy": 0.831,
+          "macro_f1": 0.7959,
+          "mcc": 0.7519
+        }
+      },
+      "worst_recording": {
+        "group": "Bearing1_4_Inner_Race_test",
+        "accuracy": 0.0
+      }
+    },
+    "optimal_fault_threshold": 0.8,
+    "calibration": {
+      "method": "dirichlet",
+      "temperature": 1.1139,
+      "ece_before": 0.0483,
+      "ece_after": 0.0276,
+      "brier_before": 0.1968,
+      "brier_after": 0.1919
+    },
+    "conformal_coverage_fixed_010": {
+      "coverage": 0.906046511627907,
+      "avg_set_size": 1.1,
+      "singleton_rate": 0.9,
+      "empty_rate": 0.0,
+      "singleton_accuracy": 0.9157622739018088,
+      "min_class_coverage": 0.8369230769230769,
+      "per_class_coverage": {
+        "Inner_Race": 0.8369230769230769,
+        "Normal": 0.8800599700149925,
+        "Outer_Race": 0.9807923169267707
+      }
+    },
+    "conformal_coverage_adaptive": {
+      "coverage": 0.9102325581395349,
+      "avg_set_size": 1.1232558139534883,
+      "singleton_rate": 0.8767441860465116,
+      "empty_rate": 0.0,
+      "singleton_accuracy": 0.9214854111405836,
+      "min_class_coverage": 0.8430769230769231,
+      "per_class_coverage": {
+        "Inner_Race": 0.8430769230769231,
+        "Normal": 0.8800599700149925,
+        "Outer_Race": 0.9867947178871549
+      }
+    },
+    "k004_recovery": {
+      "n_windows": 30,
+      "static_acc": 0.0333,
+      "online_cal_post_warmup_n": 25,
+      "online_cal_acc": 1.0
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "w_bv": 0.0,
+        "calibrator_method": "dirichlet",
+        "temperature": 1.1139,
+        "ece_before_cal": 0.0483,
+        "ece_after_cal": 0.0276,
+        "brier_before_cal": 0.1968,
+        "brier_after_cal": 0.1919,
+        "optimal_tau_fault": 0.8,
+        "argmax_metrics": {
+          "n": 2150,
+          "accuracy": 0.8637,
+          "macro_precision": 0.8658,
+          "macro_recall": 0.8628,
+          "macro_f1": 0.8634,
+          "weighted_f1": 0.8651,
+          "balanced_accuracy": 0.8628,
+          "mcc": 0.7952,
+          "macro_roc_auc": 0.9617,
+          "macro_pr_auc": 0.9288,
+          "ece": 0.0276,
+          "brier_score": 0.1919,
+          "fault_recall": 0.9764,
+          "fpr": 0.1199,
+          "fnr": 0.0236,
+          "confusion_matrix": [
+            [
+              544,
+              34,
+              72
+            ],
+            [
+              59,
+              587,
+              21
+            ],
+            [
+              106,
+              1,
+              726
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              83.7,
+              5.2,
+              11.1
+            ],
+            [
+              8.8,
+              88.0,
+              3.1
+            ],
+            [
+              12.7,
+              0.1,
+              87.2
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              76.7,
+              5.5,
+              8.8
+            ],
+            [
+              8.3,
+              94.4,
+              2.6
+            ],
+            [
+              15.0,
+              0.2,
+              88.6
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9106,
+              "macro_f1": 0.9161,
+              "mcc": 0.8763
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.6125,
+              "macro_f1": 0.4584,
+              "mcc": 0.3767
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        },
+        "cost_sensitive_metrics": {
+          "n": 2150,
+          "accuracy": 0.8595,
+          "macro_precision": 0.8585,
+          "macro_recall": 0.8593,
+          "macro_f1": 0.8583,
+          "weighted_f1": 0.8605,
+          "balanced_accuracy": 0.8593,
+          "mcc": 0.789,
+          "macro_roc_auc": 0.9617,
+          "macro_pr_auc": 0.9288,
+          "ece": 0.0276,
+          "brier_score": 0.1919,
+          "fault_recall": 0.9562,
+          "fpr": 0.1124,
+          "fnr": 0.0438,
+          "confusion_matrix": [
+            [
+              540,
+              50,
+              60
+            ],
+            [
+              59,
+              592,
+              16
+            ],
+            [
+              102,
+              15,
+              716
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              83.1,
+              7.7,
+              9.2
+            ],
+            [
+              8.8,
+              88.8,
+              2.4
+            ],
+            [
+              12.2,
+              1.8,
+              86.0
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              77.0,
+              7.6,
+              7.6
+            ],
+            [
+              8.4,
+              90.1,
+              2.0
+            ],
+            [
+              14.6,
+              2.3,
+              90.4
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9106,
+              "macro_f1": 0.9161,
+              "mcc": 0.8763
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.59,
+              "macro_f1": 0.4824,
+              "mcc": 0.3453
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        }
+      },
+      {
+        "seed": 43,
+        "w_bv": 0.0,
+        "calibrator_method": "dirichlet",
+        "temperature": 1.1189,
+        "ece_before_cal": 0.0537,
+        "ece_after_cal": 0.0278,
+        "brier_before_cal": 0.1945,
+        "brier_after_cal": 0.185,
+        "optimal_tau_fault": 0.8,
+        "argmax_metrics": {
+          "n": 2150,
+          "accuracy": 0.8805,
+          "macro_precision": 0.8819,
+          "macro_recall": 0.8787,
+          "macro_f1": 0.8795,
+          "weighted_f1": 0.8815,
+          "balanced_accuracy": 0.8787,
+          "mcc": 0.8202,
+          "macro_roc_auc": 0.9652,
+          "macro_pr_auc": 0.9336,
+          "ece": 0.0278,
+          "brier_score": 0.185,
+          "fault_recall": 0.9791,
+          "fpr": 0.1199,
+          "fnr": 0.0209,
+          "confusion_matrix": [
+            [
+              557,
+              31,
+              62
+            ],
+            [
+              59,
+              587,
+              21
+            ],
+            [
+              84,
+              0,
+              749
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              85.7,
+              4.8,
+              9.5
+            ],
+            [
+              8.8,
+              88.0,
+              3.1
+            ],
+            [
+              10.1,
+              0.0,
+              89.9
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              79.6,
+              5.0,
+              7.5
+            ],
+            [
+              8.4,
+              95.0,
+              2.5
+            ],
+            [
+              12.0,
+              0.0,
+              90.0
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9337,
+              "macro_f1": 0.9374,
+              "mcc": 0.906
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.645,
+              "macro_f1": 0.482,
+              "mcc": 0.4321
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        },
+        "cost_sensitive_metrics": {
+          "n": 2150,
+          "accuracy": 0.8758,
+          "macro_precision": 0.8741,
+          "macro_recall": 0.8746,
+          "macro_f1": 0.8739,
+          "weighted_f1": 0.8766,
+          "balanced_accuracy": 0.8746,
+          "mcc": 0.8132,
+          "macro_roc_auc": 0.9652,
+          "macro_pr_auc": 0.9336,
+          "ece": 0.0278,
+          "brier_score": 0.185,
+          "fault_recall": 0.9582,
+          "fpr": 0.1169,
+          "fnr": 0.0418,
+          "confusion_matrix": [
+            [
+              554,
+              49,
+              47
+            ],
+            [
+              59,
+              589,
+              19
+            ],
+            [
+              80,
+              13,
+              740
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              85.2,
+              7.5,
+              7.2
+            ],
+            [
+              8.8,
+              88.3,
+              2.8
+            ],
+            [
+              9.6,
+              1.6,
+              88.8
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              79.9,
+              7.5,
+              5.8
+            ],
+            [
+              8.5,
+              90.5,
+              2.4
+            ],
+            [
+              11.5,
+              2.0,
+              91.8
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9337,
+              "macro_f1": 0.9374,
+              "mcc": 0.906
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.62,
+              "macro_f1": 0.4943,
+              "mcc": 0.3924
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        }
+      },
+      {
+        "seed": 44,
+        "w_bv": 0.0,
+        "calibrator_method": "dirichlet",
+        "temperature": 1.1023,
+        "ece_before_cal": 0.0477,
+        "ece_after_cal": 0.0241,
+        "brier_before_cal": 0.1951,
+        "brier_after_cal": 0.1885,
+        "optimal_tau_fault": 0.79,
+        "argmax_metrics": {
+          "n": 2150,
+          "accuracy": 0.8707,
+          "macro_precision": 0.8725,
+          "macro_recall": 0.8696,
+          "macro_f1": 0.8702,
+          "weighted_f1": 0.872,
+          "balanced_accuracy": 0.8696,
+          "mcc": 0.8057,
+          "macro_roc_auc": 0.9633,
+          "macro_pr_auc": 0.9296,
+          "ece": 0.0241,
+          "brier_score": 0.1885,
+          "fault_recall": 0.9771,
+          "fpr": 0.1199,
+          "fnr": 0.0229,
+          "confusion_matrix": [
+            [
+              551,
+              34,
+              65
+            ],
+            [
+              59,
+              587,
+              21
+            ],
+            [
+              99,
+              0,
+              734
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              84.8,
+              5.2,
+              10.0
+            ],
+            [
+              8.8,
+              88.0,
+              3.1
+            ],
+            [
+              11.9,
+              0.0,
+              88.1
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              77.7,
+              5.5,
+              7.9
+            ],
+            [
+              8.3,
+              94.5,
+              2.6
+            ],
+            [
+              14.0,
+              0.0,
+              89.5
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9187,
+              "macro_f1": 0.9235,
+              "mcc": 0.8865
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.63,
+              "macro_f1": 0.4721,
+              "mcc": 0.4061
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        },
+        "cost_sensitive_metrics": {
+          "n": 2150,
+          "accuracy": 0.8688,
+          "macro_precision": 0.8679,
+          "macro_recall": 0.8683,
+          "macro_f1": 0.8675,
+          "weighted_f1": 0.8699,
+          "balanced_accuracy": 0.8683,
+          "mcc": 0.8029,
+          "macro_roc_auc": 0.9633,
+          "macro_pr_auc": 0.9296,
+          "ece": 0.0241,
+          "brier_score": 0.1885,
+          "fault_recall": 0.9609,
+          "fpr": 0.1109,
+          "fnr": 0.0391,
+          "confusion_matrix": [
+            [
+              548,
+              47,
+              55
+            ],
+            [
+              59,
+              593,
+              15
+            ],
+            [
+              95,
+              11,
+              727
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              84.3,
+              7.2,
+              8.5
+            ],
+            [
+              8.8,
+              88.9,
+              2.2
+            ],
+            [
+              11.4,
+              1.3,
+              87.3
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              78.1,
+              7.2,
+              6.9
+            ],
+            [
+              8.4,
+              91.1,
+              1.9
+            ],
+            [
+              13.5,
+              1.7,
+              91.2
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9187,
+              "macro_f1": 0.9235,
+              "mcc": 0.8865
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.62,
+              "macro_f1": 0.5078,
+              "mcc": 0.3922
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        }
+      },
+      {
+        "seed": 45,
+        "w_bv": 0.0,
+        "calibrator_method": "dirichlet",
+        "temperature": 1.0979,
+        "ece_before_cal": 0.0489,
+        "ece_after_cal": 0.02,
+        "brier_before_cal": 0.1981,
+        "brier_after_cal": 0.1888,
+        "optimal_tau_fault": 0.8,
+        "argmax_metrics": {
+          "n": 2150,
+          "accuracy": 0.8693,
+          "macro_precision": 0.8711,
+          "macro_recall": 0.8681,
+          "macro_f1": 0.8687,
+          "weighted_f1": 0.8706,
+          "balanced_accuracy": 0.8681,
+          "mcc": 0.8035,
+          "macro_roc_auc": 0.9623,
+          "macro_pr_auc": 0.9273,
+          "ece": 0.02,
+          "brier_score": 0.1888,
+          "fault_recall": 0.9771,
+          "fpr": 0.1199,
+          "fnr": 0.0229,
+          "confusion_matrix": [
+            [
+              548,
+              34,
+              68
+            ],
+            [
+              59,
+              587,
+              21
+            ],
+            [
+              99,
+              0,
+              734
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              84.3,
+              5.2,
+              10.5
+            ],
+            [
+              8.8,
+              88.0,
+              3.1
+            ],
+            [
+              11.9,
+              0.0,
+              88.1
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              77.6,
+              5.5,
+              8.3
+            ],
+            [
+              8.4,
+              94.5,
+              2.6
+            ],
+            [
+              14.0,
+              0.0,
+              89.2
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9197,
+              "macro_f1": 0.9244,
+              "mcc": 0.8878
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.62,
+              "macro_f1": 0.4643,
+              "mcc": 0.389
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        },
+        "cost_sensitive_metrics": {
+          "n": 2150,
+          "accuracy": 0.8647,
+          "macro_precision": 0.8639,
+          "macro_recall": 0.864,
+          "macro_f1": 0.8634,
+          "weighted_f1": 0.8656,
+          "balanced_accuracy": 0.864,
+          "mcc": 0.7965,
+          "macro_roc_auc": 0.9623,
+          "macro_pr_auc": 0.9273,
+          "ece": 0.02,
+          "brier_score": 0.1888,
+          "fault_recall": 0.9602,
+          "fpr": 0.1184,
+          "fnr": 0.0398,
+          "confusion_matrix": [
+            [
+              546,
+              47,
+              57
+            ],
+            [
+              59,
+              588,
+              20
+            ],
+            [
+              96,
+              12,
+              725
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              84.0,
+              7.2,
+              8.8
+            ],
+            [
+              8.8,
+              88.2,
+              3.0
+            ],
+            [
+              11.5,
+              1.4,
+              87.0
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              77.9,
+              7.3,
+              7.1
+            ],
+            [
+              8.4,
+              90.9,
+              2.5
+            ],
+            [
+              13.7,
+              1.9,
+              90.4
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9197,
+              "macro_f1": 0.9244,
+              "mcc": 0.8878
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.595,
+              "macro_f1": 0.4674,
+              "mcc": 0.3503
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        }
+      },
+      {
+        "seed": 46,
+        "w_bv": 0.0,
+        "calibrator_method": "dirichlet",
+        "temperature": 1.111,
+        "ece_before_cal": 0.0489,
+        "ece_after_cal": 0.0236,
+        "brier_before_cal": 0.1965,
+        "brier_after_cal": 0.1895,
+        "optimal_tau_fault": 0.8,
+        "argmax_metrics": {
+          "n": 2150,
+          "accuracy": 0.8693,
+          "macro_precision": 0.8711,
+          "macro_recall": 0.8679,
+          "macro_f1": 0.8687,
+          "weighted_f1": 0.8705,
+          "balanced_accuracy": 0.8679,
+          "mcc": 0.8034,
+          "macro_roc_auc": 0.9618,
+          "macro_pr_auc": 0.922,
+          "ece": 0.0236,
+          "brier_score": 0.1895,
+          "fault_recall": 0.9777,
+          "fpr": 0.1199,
+          "fnr": 0.0223,
+          "confusion_matrix": [
+            [
+              546,
+              33,
+              71
+            ],
+            [
+              59,
+              587,
+              21
+            ],
+            [
+              97,
+              0,
+              736
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              84.0,
+              5.1,
+              10.9
+            ],
+            [
+              8.8,
+              88.0,
+              3.1
+            ],
+            [
+              11.6,
+              0.0,
+              88.4
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              77.8,
+              5.3,
+              8.6
+            ],
+            [
+              8.4,
+              94.7,
+              2.5
+            ],
+            [
+              13.8,
+              0.0,
+              88.9
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9207,
+              "macro_f1": 0.9253,
+              "mcc": 0.8891
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.6175,
+              "macro_f1": 0.4612,
+              "mcc": 0.385
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        },
+        "cost_sensitive_metrics": {
+          "n": 2150,
+          "accuracy": 0.8656,
+          "macro_precision": 0.8643,
+          "macro_recall": 0.8647,
+          "macro_f1": 0.8641,
+          "weighted_f1": 0.8665,
+          "balanced_accuracy": 0.8647,
+          "mcc": 0.7978,
+          "macro_roc_auc": 0.9618,
+          "macro_pr_auc": 0.922,
+          "ece": 0.0236,
+          "brier_score": 0.1895,
+          "fault_recall": 0.9582,
+          "fpr": 0.1139,
+          "fnr": 0.0418,
+          "confusion_matrix": [
+            [
+              543,
+              49,
+              58
+            ],
+            [
+              59,
+              591,
+              17
+            ],
+            [
+              93,
+              13,
+              727
+            ]
+          ],
+          "row_norm_pct": [
+            [
+              83.5,
+              7.5,
+              8.9
+            ],
+            [
+              8.8,
+              88.6,
+              2.5
+            ],
+            [
+              11.2,
+              1.6,
+              87.3
+            ]
+          ],
+          "col_norm_pct": [
+            [
+              78.1,
+              7.5,
+              7.2
+            ],
+            [
+              8.5,
+              90.5,
+              2.1
+            ],
+            [
+              13.4,
+              2.0,
+              90.6
+            ]
+          ],
+          "per_dataset": {
+            "CWRU": {
+              "n": 230,
+              "accuracy": 0.9957,
+              "macro_f1": 0.9966,
+              "mcc": 0.993
+            },
+            "IMS": {
+              "n": 240,
+              "accuracy": 1.0,
+              "macro_f1": 1.0,
+              "mcc": 1.0
+            },
+            "MFPT": {
+              "n": 996,
+              "accuracy": 0.9207,
+              "macro_f1": 0.9253,
+              "mcc": 0.8891
+            },
+            "Paderborn": {
+              "n": 400,
+              "accuracy": 0.5975,
+              "macro_f1": 0.4833,
+              "mcc": 0.3561
+            },
+            "XJTU-SY": {
+              "n": 284,
+              "accuracy": 0.831,
+              "macro_f1": 0.7959,
+              "mcc": 0.7519
+            }
+          },
+          "worst_recording": {
+            "group": "Bearing1_4_Inner_Race_test",
+            "accuracy": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "cloud_maxscan_v2": {
+    "generated_at_utc": "2026-11-20T20:44:17.459336+00:00",
+    "val_sweep_n_cases": 40,
+    "validated_hyperparameters": {
+      "threshold": 0.4,
+      "tie_break_margin": 0.04,
+      "val_score": 0.8792
+    },
+    "val_sweep_grid": [
+      {
+        "threshold": 0.4,
+        "tie_break_margin": 0.04,
+        "val_ac_at_1": 0.825,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8792
+      },
+      {
+        "threshold": 0.4,
+        "tie_break_margin": 0.08,
+        "val_ac_at_1": 0.825,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8792
+      },
+      {
+        "threshold": 0.4,
+        "tie_break_margin": 0.12,
+        "val_ac_at_1": 0.8,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8667
+      },
+      {
+        "threshold": 0.4,
+        "tie_break_margin": 0.16,
+        "val_ac_at_1": 0.8,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8667
+      },
+      {
+        "threshold": 0.5,
+        "tie_break_margin": 0.04,
+        "val_ac_at_1": 0.825,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8792
+      },
+      {
+        "threshold": 0.5,
+        "tie_break_margin": 0.08,
+        "val_ac_at_1": 0.825,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8792
+      },
+      {
+        "threshold": 0.5,
+        "tie_break_margin": 0.12,
+        "val_ac_at_1": 0.8,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8667
+      },
+      {
+        "threshold": 0.5,
+        "tie_break_margin": 0.16,
+        "val_ac_at_1": 0.8,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8667
+      },
+      {
+        "threshold": 0.6,
+        "tie_break_margin": 0.04,
+        "val_ac_at_1": 0.825,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8792
+      },
+      {
+        "threshold": 0.6,
+        "tie_break_margin": 0.08,
+        "val_ac_at_1": 0.825,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8792
+      },
+      {
+        "threshold": 0.6,
+        "tie_break_margin": 0.12,
+        "val_ac_at_1": 0.8,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8667
+      },
+      {
+        "threshold": 0.6,
+        "tie_break_margin": 0.16,
+        "val_ac_at_1": 0.8,
+        "val_ac_at_3": 0.925,
+        "val_fault_f1": 0.9417,
+        "composite_score": 0.8667
+      }
+    ],
+    "test_blind_no_inject_time": {
+      "mode": "BLIND_NO_INJECT_TIME",
+      "n_cases": 93,
+      "threshold": 0.4,
+      "tie_break_margin": 0.04,
+      "ac_at_1": 0.7849,
+      "ac_at_3": 0.9355,
+      "fault_accuracy": 0.8925,
+      "macro_precision": 0.8993,
+      "macro_recall": 0.893,
+      "macro_f1": 0.8948,
+      "weighted_f1": 0.8934,
+      "mcc": 0.8661,
+      "macro_roc_auc": 0.9752,
+      "macro_pr_auc": 0.9215,
+      "ece": 0.135,
+      "brier_score": 0.208,
+      "class_names": [
+        "CPU_Spike",
+        "Disk_Stress",
+        "Latency_Surge",
+        "Memory_Leak",
+        "Network_Loss"
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          17,
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          0,
+          14
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          88.9,
+          0.0,
+          0.0,
+          0.0,
+          11.1
+        ],
+        [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          89.5,
+          0.0,
+          10.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          94.4,
+          5.6
+        ],
+        [
+          0.0,
+          5.3,
+          21.1,
+          0.0,
+          73.7
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          10.5
+        ],
+        [
+          0.0,
+          95.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          81.0,
+          0.0,
+          10.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          5.3
+        ],
+        [
+          0.0,
+          5.0,
+          19.0,
+          0.0,
+          73.7
+        ]
+      ],
+      "mean_latency_ms": 752.71,
+      "p95_latency_ms": 1648.55,
+      "max_latency_ms": 1932.48,
+      "mean_prescreen_ms": 19.42,
+      "wall_time_sec": 74.5
+    },
+    "test_oracle_with_inject_time": {
+      "mode": "ORACLE_WITH_INJECT_TIME",
+      "n_cases": 93,
+      "threshold": 0.4,
+      "tie_break_margin": 0.04,
+      "ac_at_1": 0.828,
+      "ac_at_3": 0.957,
+      "fault_accuracy": 0.8925,
+      "macro_precision": 0.8975,
+      "macro_recall": 0.8936,
+      "macro_f1": 0.8934,
+      "weighted_f1": 0.8917,
+      "mcc": 0.8667,
+      "macro_roc_auc": 0.9773,
+      "macro_pr_auc": 0.9251,
+      "ece": 0.1074,
+      "brier_score": 0.1863,
+      "class_names": [
+        "CPU_Spike",
+        "Disk_Stress",
+        "Latency_Surge",
+        "Memory_Leak",
+        "Network_Loss"
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0,
+          13
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          88.9,
+          0.0,
+          0.0,
+          0.0,
+          11.1
+        ],
+        [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          89.5,
+          0.0,
+          10.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.3,
+          26.3,
+          0.0,
+          68.4
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          11.8
+        ],
+        [
+          0.0,
+          95.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          77.3,
+          0.0,
+          11.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.0,
+          22.7,
+          0.0,
+          76.5
+        ]
+      ],
+      "mean_latency_ms": 777.57,
+      "p95_latency_ms": 1670.55,
+      "max_latency_ms": 2075.28,
+      "mean_prescreen_ms": 20.25,
+      "wall_time_sec": 75.06
+    }
+  },
+  "rul_ground_truth_benchmark": {
+    "generated_at_utc": "2026-11-20T20:57:52.055440+00:00",
+    "model_label": "Log-Linear Theil-Sen RUL Trend (Safeguard S4 Dual-Gated)",
+    "n_trajectories": 6,
+    "mean_hi_spearman_rho": 0.4462,
+    "mean_mae_life_pct": 37.01,
+    "mean_rmse_life_pct": 46.65,
+    "mean_phm08_score_pct": 2564.8173,
+    "note": "Evaluated strictly causally using Log-Linear Theil-Sen extrapolation from Safeguard-4 gated degradation trajectories on unseen bearings. Asymmetric PHM08 score penalizes late (unsafe) RUL over-estimates exponentially more than early (conservative) estimates.",
+    "trajectories": [
+      {
+        "trajectory": "XJTU_Bearing1_3",
+        "dataset": "XJTU-SY",
+        "n_snapshots_evaluated": 158,
+        "dt_seconds": 60.0,
+        "total_life_minutes": 157.0,
+        "n_finite_ttc_predictions": 37,
+        "first_ttc_warning_snapshot": 60,
+        "warning_lead_time_minutes": 97.0,
+        "hi_start_pct": 97.6,
+        "hi_end_pct": 83.5,
+        "hi_spearman_rho": 0.6842,
+        "mae_minutes": 48.93,
+        "rmse_minutes": 72.59,
+        "mae_life_pct": 31.16,
+        "rmse_life_pct": 46.23,
+        "phm08_mean_score_pct": 1249.8214
+      },
+      {
+        "trajectory": "XJTU_Bearing2_4",
+        "dataset": "XJTU-SY",
+        "n_snapshots_evaluated": 42,
+        "dt_seconds": 60.0,
+        "total_life_minutes": 41.0,
+        "n_finite_ttc_predictions": 13,
+        "first_ttc_warning_snapshot": 26,
+        "warning_lead_time_minutes": 15.0,
+        "hi_start_pct": 89.5,
+        "hi_end_pct": 33.5,
+        "hi_spearman_rho": 0.7775,
+        "mae_minutes": 9.43,
+        "rmse_minutes": 17.7,
+        "mae_life_pct": 23.0,
+        "rmse_life_pct": 43.18,
+        "phm08_mean_score_pct": 3389.3103
+      },
+      {
+        "trajectory": "XJTU_Bearing3_4",
+        "dataset": "XJTU-SY",
+        "n_snapshots_evaluated": 118,
+        "dt_seconds": 780.0,
+        "total_life_minutes": 1521.0,
+        "n_finite_ttc_predictions": 11,
+        "first_ttc_warning_snapshot": 88,
+        "warning_lead_time_minutes": 377.0,
+        "hi_start_pct": 92.3,
+        "hi_end_pct": 54.6,
+        "hi_spearman_rho": 0.5649,
+        "mae_minutes": 299.05,
+        "rmse_minutes": 417.18,
+        "mae_life_pct": 19.66,
+        "rmse_life_pct": 27.43,
+        "phm08_mean_score_pct": 73.0452
+      },
+      {
+        "trajectory": "IMS_1st_Bearing3_IR",
+        "dataset": "IMS",
+        "n_snapshots_evaluated": 115,
+        "dt_seconds": 11400.0,
+        "total_life_minutes": 21660.0,
+        "n_finite_ttc_predictions": 15,
+        "first_ttc_warning_snapshot": 16,
+        "warning_lead_time_minutes": 18620.0,
+        "hi_start_pct": 91.5,
+        "hi_end_pct": 78.9,
+        "hi_spearman_rho": 0.3724,
+        "mae_minutes": 8216.15,
+        "rmse_minutes": 9742.7,
+        "mae_life_pct": 37.93,
+        "rmse_life_pct": 44.98,
+        "phm08_mean_score_pct": 196.1301
+      },
+      {
+        "trajectory": "IMS_2nd_Bearing1_OR",
+        "dataset": "IMS",
+        "n_snapshots_evaluated": 124,
+        "dt_seconds": 4800.0,
+        "total_life_minutes": 9840.0,
+        "n_finite_ttc_predictions": 8,
+        "first_ttc_warning_snapshot": 15,
+        "warning_lead_time_minutes": 8640.0,
+        "hi_start_pct": 92.2,
+        "hi_end_pct": 86.8,
+        "hi_spearman_rho": 0.2919,
+        "mae_minutes": 8353.26,
+        "rmse_minutes": 8752.37,
+        "mae_life_pct": 84.89,
+        "rmse_life_pct": 88.95,
+        "phm08_mean_score_pct": 10447.1239
+      },
+      {
+        "trajectory": "IMS_3rd_Bearing3_OR",
+        "dataset": "IMS",
+        "n_snapshots_evaluated": 112,
+        "dt_seconds": 34200.0,
+        "total_life_minutes": 63270.0,
+        "n_finite_ttc_predictions": 3,
+        "first_ttc_warning_snapshot": 109,
+        "warning_lead_time_minutes": 1140.0,
+        "hi_start_pct": 95.6,
+        "hi_end_pct": 78.6,
+        "hi_spearman_rho": -0.0139,
+        "mae_minutes": 16087.72,
+        "rmse_minutes": 18442.0,
+        "mae_life_pct": 25.43,
+        "rmse_life_pct": 29.15,
+        "phm08_mean_score_pct": 33.4729
+      }
+    ],
+    "wall_time_sec": 371.87
+  },
+  "tier2_dual_gru_10class": {
+    "clean": {
+      "n": 572,
+      "class_names": [
+        "Ball_007",
+        "Ball_014",
+        "Ball_021",
+        "IR_007",
+        "IR_014",
+        "IR_021",
+        "Normal",
+        "OR_007",
+        "OR_014",
+        "OR_021"
+      ],
+      "accuracy": 0.9825,
+      "balanced_accuracy": 0.9831,
+      "macro_precision": 0.9836,
+      "macro_recall": 0.9831,
+      "macro_f1": 0.9829,
+      "weighted_f1": 0.9824,
+      "micro_f1": 0.9825,
+      "mcc": 0.9807,
+      "macro_roc_auc": 0.9996,
+      "macro_pr_auc": 0.9976,
+      "ece": 0.0252,
+      "brier_score": 0.0265,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          57,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          59,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          51,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          59,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          43,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          59,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          58,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          59,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          58,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          59
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          96.6,
+          0.0,
+          3.4,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          11.9,
+          0.0,
+          86.4,
+          0.0,
+          0.0,
+          1.7,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          89.1,
+          0.0,
+          3.8,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.9,
+          0.0,
+          96.2,
+          0.0,
+          0.0,
+          1.7,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          98.3,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0
+        ]
+      ]
+    },
+    "awgn_10db": {
+      "n": 572,
+      "class_names": [
+        "Ball_007",
+        "Ball_014",
+        "Ball_021",
+        "IR_007",
+        "IR_014",
+        "IR_021",
+        "Normal",
+        "OR_007",
+        "OR_014",
+        "OR_021"
+      ],
+      "accuracy": 0.9913,
+      "balanced_accuracy": 0.9915,
+      "macro_precision": 0.9916,
+      "macro_recall": 0.9915,
+      "macro_f1": 0.9915,
+      "weighted_f1": 0.9912,
+      "micro_f1": 0.9913,
+      "mcc": 0.9903,
+      "macro_roc_auc": 0.9996,
+      "macro_pr_auc": 0.9976,
+      "ece": 0.0257,
+      "brier_score": 0.0246,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          55,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          59,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          58,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          59,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          43,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          59,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          58,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          59,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          58,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          59
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          93.2,
+          0.0,
+          5.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.7,
+          0.0
+        ],
+        [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.7,
+          0.0,
+          98.3,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          98.2,
+          0.0,
+          4.9,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.7,
+          0.0
+        ],
+        [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.8,
+          0.0,
+          95.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          98.3,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0
+        ]
+      ]
+    }
+  },
+  "pakistani_grid_wavelet_gru_gate": {
+    "n": 480,
+    "class_names": [
+      "NORMAL_PASS",
+      "HOLD_GRID_TRANSIENT",
+      "NOTCH_AND_DENOISE",
+      "CONFIRM_THREAT_EVAL"
+    ],
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "micro_f1": 1.0,
+    "mcc": 1.0,
+    "macro_roc_auc": 1.0,
+    "macro_pr_auc": 1.0,
+    "ece": 0.0011,
+    "brier_score": 0.0001,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        156,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        108,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        108,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        108
+      ]
+    ],
+    "row_norm_pct": [
+      [
+        100.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        100.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        100.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        100.0
+      ]
+    ],
+    "col_norm_pct": [
+      [
+        100.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        100.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        100.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        100.0
+      ]
+    ],
+    "grid_transient_false_alarm_rate": 0.0,
+    "n_grid_transient_windows": 108,
+    "field_validation_gap": "Evaluated on physically parameterized synthetic WAPDA/LESCO grid disturbances (50/100 Hz hum, load-shedding coast-down, power-return inrush, ATS brownout) superimposed onto held-out real CWRU test waveforms. Real on-site Pakistani feeder recordings remain a field-data validation gate prior to unattended production trip activation."
+  },
+  "cloud_ensemble_re1_test": {
+    "binary_xgb": {
+      "n": 22331,
+      "class_names": [
+        "Normal",
+        "Anomaly"
+      ],
+      "accuracy": 0.9558,
+      "balanced_accuracy": 0.9559,
+      "macro_precision": 0.9565,
+      "macro_recall": 0.9559,
+      "macro_f1": 0.9558,
+      "weighted_f1": 0.9558,
+      "micro_f1": 0.9558,
+      "mcc": 0.9124,
+      "macro_roc_auc": 0.9899,
+      "macro_pr_auc": 0.9915,
+      "ece": 0.0189,
+      "brier_score": 0.0705,
+      "fpr": 0.025,
+      "fnr": 0.0632,
+      "confusion_matrix": [
+        [
+          10859,
+          278
+        ],
+        [
+          708,
+          10486
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          97.5,
+          2.5
+        ],
+        [
+          6.3,
+          93.7
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          93.9,
+          2.6
+        ],
+        [
+          6.1,
+          97.4
+        ]
+      ]
+    },
+    "multiclass_6class_ensemble": {
+      "n": 22331,
+      "class_names": [
+        "CPU_Spike",
+        "Disk_Stress",
+        "Latency_Surge",
+        "Memory_Leak",
+        "Network_Loss",
+        "Normal"
+      ],
+      "accuracy": 0.9235,
+      "balanced_accuracy": 0.8368,
+      "macro_precision": 0.8673,
+      "macro_recall": 0.8368,
+      "macro_f1": 0.8497,
+      "weighted_f1": 0.9194,
+      "micro_f1": 0.9235,
+      "mcc": 0.8885,
+      "macro_roc_auc": 0.9828,
+      "macro_pr_auc": 0.8703,
+      "ece": 0.0367,
+      "brier_score": 0.1228,
+      "fpr": 0.0169,
+      "fnr": 0.0673,
+      "confusion_matrix": [
+        [
+          3166,
+          0,
+          10,
+          0,
+          3,
+          43
+        ],
+        [
+          0,
+          1358,
+          0,
+          0,
+          6,
+          23
+        ],
+        [
+          2,
+          0,
+          898,
+          3,
+          307,
+          321
+        ],
+        [
+          0,
+          3,
+          1,
+          3486,
+          1,
+          32
+        ],
+        [
+          0,
+          0,
+          432,
+          0,
+          765,
+          334
+        ],
+        [
+          3,
+          33,
+          91,
+          0,
+          61,
+          10949
+        ]
+      ],
+      "row_norm_pct": [
+        [
+          98.3,
+          0.0,
+          0.3,
+          0.0,
+          0.1,
+          1.3
+        ],
+        [
+          0.0,
+          97.9,
+          0.0,
+          0.0,
+          0.4,
+          1.7
+        ],
+        [
+          0.1,
+          0.0,
+          58.7,
+          0.2,
+          20.1,
+          21.0
+        ],
+        [
+          0.0,
+          0.1,
+          0.0,
+          98.9,
+          0.0,
+          0.9
+        ],
+        [
+          0.0,
+          0.0,
+          28.2,
+          0.0,
+          50.0,
+          21.8
+        ],
+        [
+          0.0,
+          0.3,
+          0.8,
+          0.0,
+          0.5,
+          98.3
+        ]
+      ],
+      "col_norm_pct": [
+        [
+          99.8,
+          0.0,
+          0.7,
+          0.0,
+          0.3,
+          0.4
+        ],
+        [
+          0.0,
+          97.4,
+          0.0,
+          0.0,
+          0.5,
+          0.2
+        ],
+        [
+          0.1,
+          0.0,
+          62.7,
+          0.1,
+          26.9,
+          2.7
+        ],
+        [
+          0.0,
+          0.2,
+          0.1,
+          99.9,
+          0.1,
+          0.3
+        ],
+        [
+          0.0,
+          0.0,
+          30.2,
+          0.0,
+          66.9,
+          2.9
+        ],
+        [
+          0.1,
+          2.4,
+          6.4,
+          0.0,
+          5.3,
+          93.6
+        ]
+      ]
+    }
+  },
+  "ood_100_trial_hallucination_audit": {
+    "n_trials_per_probe": 100,
+    "sensor_universal_3class": {
+      "pure_awgn": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      },
+      "pure_50hz_sine": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      },
+      "constant_dc": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      }
+    },
+    "sensor_tier2_10class": {
+      "pure_awgn": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      },
+      "pure_50hz_sine": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      },
+      "constant_dc": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      }
+    },
+    "cloud_brain": {
+      "high_var_awgn": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      },
+      "all_nan": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      },
+      "all_zeros": {
+        "hallucinations": 0,
+        "n_trials": 100,
+        "hallucination_rate": 0.0
+      }
+    }
+  },
+  "latency_benchmarks": {
+    "edge_sensor_tier1_universal_single_ms": {
+      "n_windows": 45,
+      "mean_ms": 47.01,
+      "p95_ms": 51.47,
+      "max_ms": 54.75,
+      "sla_target_ms": 50.0,
+      "sla_pass": false
+    },
+    "edge_sensor_tier1_universal_dual_ms": {
+      "n_windows": 45,
+      "mean_ms": 54.3,
+      "p95_ms": 58.7,
+      "max_ms": 59.44,
+      "sla_target_ms": 50.0,
+      "sla_pass": false
+    },
+    "edge_sensor_tier2_dual_gru_ms": {
+      "n_windows": 45,
+      "mean_ms": 33.84,
+      "p95_ms": 36.32,
+      "max_ms": 37.03,
+      "sla_target_ms": 50.0,
+      "sla_pass": true
+    },
+    "cloud_maxscan_blind_ms": {
+      "n_cases": 93,
+      "mean_ms": 752.71,
+      "p95_ms": 1648.55,
+      "max_ms": 1932.48,
+      "sla_target_ms": 1500.0,
+      "sla_pass": true
+    }
+  },
+  "audit_evidence_wall_time_sec": 26.95
+}

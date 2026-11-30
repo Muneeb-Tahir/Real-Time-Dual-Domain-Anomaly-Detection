@@ -1,0 +1,389 @@
+{
+  "generated_at_utc": "2026-11-20T20:44:17.459336+00:00",
+  "val_sweep_n_cases": 40,
+  "validated_hyperparameters": {
+    "threshold": 0.4,
+    "tie_break_margin": 0.04,
+    "val_score": 0.8792
+  },
+  "val_sweep_grid": [
+    {
+      "threshold": 0.4,
+      "tie_break_margin": 0.04,
+      "val_ac_at_1": 0.825,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8792
+    },
+    {
+      "threshold": 0.4,
+      "tie_break_margin": 0.08,
+      "val_ac_at_1": 0.825,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8792
+    },
+    {
+      "threshold": 0.4,
+      "tie_break_margin": 0.12,
+      "val_ac_at_1": 0.8,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8667
+    },
+    {
+      "threshold": 0.4,
+      "tie_break_margin": 0.16,
+      "val_ac_at_1": 0.8,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8667
+    },
+    {
+      "threshold": 0.5,
+      "tie_break_margin": 0.04,
+      "val_ac_at_1": 0.825,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8792
+    },
+    {
+      "threshold": 0.5,
+      "tie_break_margin": 0.08,
+      "val_ac_at_1": 0.825,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8792
+    },
+    {
+      "threshold": 0.5,
+      "tie_break_margin": 0.12,
+      "val_ac_at_1": 0.8,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8667
+    },
+    {
+      "threshold": 0.5,
+      "tie_break_margin": 0.16,
+      "val_ac_at_1": 0.8,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8667
+    },
+    {
+      "threshold": 0.6,
+      "tie_break_margin": 0.04,
+      "val_ac_at_1": 0.825,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8792
+    },
+    {
+      "threshold": 0.6,
+      "tie_break_margin": 0.08,
+      "val_ac_at_1": 0.825,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8792
+    },
+    {
+      "threshold": 0.6,
+      "tie_break_margin": 0.12,
+      "val_ac_at_1": 0.8,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8667
+    },
+    {
+      "threshold": 0.6,
+      "tie_break_margin": 0.16,
+      "val_ac_at_1": 0.8,
+      "val_ac_at_3": 0.925,
+      "val_fault_f1": 0.9417,
+      "composite_score": 0.8667
+    }
+  ],
+  "test_blind_no_inject_time": {
+    "mode": "BLIND_NO_INJECT_TIME",
+    "n_cases": 93,
+    "threshold": 0.4,
+    "tie_break_margin": 0.04,
+    "ac_at_1": 0.7849,
+    "ac_at_3": 0.9355,
+    "fault_accuracy": 0.8925,
+    "macro_precision": 0.8993,
+    "macro_recall": 0.893,
+    "macro_f1": 0.8948,
+    "weighted_f1": 0.8934,
+    "mcc": 0.8661,
+    "macro_roc_auc": 0.9752,
+    "macro_pr_auc": 0.9215,
+    "ece": 0.135,
+    "brier_score": 0.208,
+    "class_names": [
+      "CPU_Spike",
+      "Disk_Stress",
+      "Latency_Surge",
+      "Memory_Leak",
+      "Network_Loss"
+    ],
+    "confusion_matrix": [
+      [
+        16,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        17,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        17,
+        1
+      ],
+      [
+        0,
+        1,
+        4,
+        0,
+        14
+      ]
+    ],
+    "row_norm_pct": [
+      [
+        88.9,
+        0.0,
+        0.0,
+        0.0,
+        11.1
+      ],
+      [
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        89.5,
+        0.0,
+        10.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        94.4,
+        5.6
+      ],
+      [
+        0.0,
+        5.3,
+        21.1,
+        0.0,
+        73.7
+      ]
+    ],
+    "col_norm_pct": [
+      [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        10.5
+      ],
+      [
+        0.0,
+        95.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        81.0,
+        0.0,
+        10.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        5.3
+      ],
+      [
+        0.0,
+        5.0,
+        19.0,
+        0.0,
+        73.7
+      ]
+    ],
+    "mean_latency_ms": 752.71,
+    "p95_latency_ms": 1648.55,
+    "max_latency_ms": 1932.48,
+    "mean_prescreen_ms": 19.42,
+    "wall_time_sec": 74.5
+  },
+  "test_oracle_with_inject_time": {
+    "mode": "ORACLE_WITH_INJECT_TIME",
+    "n_cases": 93,
+    "threshold": 0.4,
+    "tie_break_margin": 0.04,
+    "ac_at_1": 0.828,
+    "ac_at_3": 0.957,
+    "fault_accuracy": 0.8925,
+    "macro_precision": 0.8975,
+    "macro_recall": 0.8936,
+    "macro_f1": 0.8934,
+    "weighted_f1": 0.8917,
+    "mcc": 0.8667,
+    "macro_roc_auc": 0.9773,
+    "macro_pr_auc": 0.9251,
+    "ece": 0.1074,
+    "brier_score": 0.1863,
+    "class_names": [
+      "CPU_Spike",
+      "Disk_Stress",
+      "Latency_Surge",
+      "Memory_Leak",
+      "Network_Loss"
+    ],
+    "confusion_matrix": [
+      [
+        16,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        17,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        1,
+        5,
+        0,
+        13
+      ]
+    ],
+    "row_norm_pct": [
+      [
+        88.9,
+        0.0,
+        0.0,
+        0.0,
+        11.1
+      ],
+      [
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        89.5,
+        0.0,
+        10.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.3,
+        26.3,
+        0.0,
+        68.4
+      ]
+    ],
+    "col_norm_pct": [
+      [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        11.8
+      ],
+      [
+        0.0,
+        95.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        77.3,
+        0.0,
+        11.8
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.0,
+        22.7,
+        0.0,
+        76.5
+      ]
+    ],
+    "mean_latency_ms": 777.57,
+    "p95_latency_ms": 1670.55,
+    "max_latency_ms": 2075.28,
+    "mean_prescreen_ms": 20.25,
+    "wall_time_sec": 75.06
+  }
+}

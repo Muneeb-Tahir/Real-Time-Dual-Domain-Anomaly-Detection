@@ -1,0 +1,11 @@
+{
+  "gate_config": {
+    "window_size": 2048,
+    "sample_rate": 48000,
+    "n_bands": 16,
+    "hidden_size": 32,
+    "max_lambda": 2.2,
+    "min_gain": 0.15
+  },
+  "best_val_loss": 0.5798
+}

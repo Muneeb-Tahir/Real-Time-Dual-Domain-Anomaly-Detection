@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vectoguard-pk"
+version = "2.0.0"
+description = "VectoGuard-PK: Physics-Guided Multi-Dataset Industrial Predictive Maintenance & Cloud Microservice Root-Cause Localization Engine"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = {text = "Proprietary / Academic Research — See NOTICE.md for Third-Party Dataset Licenses"}
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "xgboost>=2.1",
+    "torch>=2.4",
+    "PyWavelets>=1.7",
+    "gymnasium>=1.0",
+    "stable-baselines3>=2.4",
+    "pydantic>=2.10",
+    "streamlit>=1.40",
+    "plotly>=5.24",
+    "pyarrow>=18.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::UserWarning",
+]
+
+[tool.setuptools.packages.find]
+include = ["vectoguard*"]

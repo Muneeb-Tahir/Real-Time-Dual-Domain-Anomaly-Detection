@@ -1,0 +1,62 @@
+# =============================================================================
+# VectoGuard-PK (.gitignore — Option A: Lightweight GitHub Repo + Release ZIP)
+# =============================================================================
+
+# Python, virtual environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.agents/
+
+# Large datasets & runtime state (28 GB local corpus + SQLite/PLC runtime)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Backups, non-project folders & legacy caches
+backups/
+Material_Not_project/
+*.bak
+*.maxscan_bak
+CWRU_dataset/
+
+# Heavy binary model weights (distributed via GitHub Release ZIP instead of Git)
+models/*.pkl
+models/**/*.pkl
+models/*.pt
+models/**/*.pt
+models/*.zip
+models/**/*.zip
+models/calibrated_machines.json
+models/cloud/*.csv
+
+# Local release archives & post-push manifest
+release_assets/
+VectoGuard_PK_v2_Release_Assets.zip
+GITHUB_PUSHED_FILES.txt
+
+# Presentations, Word guides, historical draft reports & scratch scripts
+# (Keeping README.md as the primary repository documentation)
+*.docx
+*.pptx
+FORENSIC_TECHNICAL_AUDIT_REPORT_V2.md
+REMEDIATION_PROGRESS.md
+NOTICE.md
+MASTER_SPECIFICATION.md
+RESEARCH_REPORT.md
+UNSEEN_DATA_IMPROVEMENT_ROADMAP.md
+VectoGuard_Audit_and_Roadmap.md
+VectoGuard_Project_Report.md
+vectoguard_project_report_revised.md
+VectoGuard_Review_and_Recommendations.md
+NB7_Accuracy_Deep_Dive.md
+NB7_Analysis_Report.md
+nb7_experiment.py
+nb7_experiment_results.json
+phase_a_extract.py
